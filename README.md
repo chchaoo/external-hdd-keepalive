@@ -9,7 +9,7 @@
 Six Windows batch scripts to back up, inspect, fix, restore and keep drives active.
 
 [![Windows](https://img.shields.io/badge/platform-Windows-0078d6)](#before-you-start)
-[![License](https://img.shields.io/badge/license-MIT-2ea44f)](LICENSE)
+[![License](https://img.shields.io/badge/license-AGPL--3.0-2ea44f)](LICENSE)
 
 **English** · [简体中文](README.zh-CN.md)
 
@@ -106,4 +106,6 @@ Backups contain the computer name; full backups also include device instance inf
 
 ## License
 
-[MIT](LICENSE)
+[AGPL-3.0](LICENSE)
+
+Copyright (c) 2026 chchaoo

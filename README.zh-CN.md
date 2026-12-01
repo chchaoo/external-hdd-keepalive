@@ -9,7 +9,7 @@
 六个 Windows 批处理脚本：备份、检查、修复、还原与保活。
 
 [![Windows](https://img.shields.io/badge/platform-Windows-0078d6)](#使用前)
-[![License](https://img.shields.io/badge/license-MIT-2ea44f)](LICENSE)
+[![License](https://img.shields.io/badge/license-AGPL--3.0-2ea44f)](LICENSE)
 
 [English](README.md) · **简体中文**
 
@@ -106,4 +106,4 @@ Fix 的设备处理范围按 WMI 实例名的 `USB`、`USBSTOR`、`SCSI`、`SBP2
 
 ## 许可
 
-[MIT](LICENSE)
+[AGPL-3.0](LICENSE)
